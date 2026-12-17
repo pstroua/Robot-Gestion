@@ -1,0 +1,16 @@
+# Rapports Robot Framework
+output.xml
+log.html
+report.html
+results/
+*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
